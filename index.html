@@ -109,11 +109,11 @@
             <ul class="list-disc list-inside text-gray-300 mt-4 space-y-2">
                 <li>Supported semi-automated workstations using UR5/UR10 robots and Cognex In-Sight vision systems for screw identification and precision assembly.</li>
 
-<li>Worked with Ethernet-based communication, IP addressing, and TCP socket communication between the Cognex vision system and UR5 robot controller.</li>
+<li>Installed the Cognex Robotic Guidance URCap in PolyScope, calibrated the screwdriver Tool Center Point (TCP), defined the work plane, and performed daily hand-eye calibration.</li>
 
-<li>Configured robot digital I/O signals for camera triggering and synchronization between the UR5 robot and Cognex vision system.</li>
+<li>Added the Cognex guidance plugin to the robot's touchscreen controller and set up static IP addresses so the camera and robot never lost connection.</li>
 
-<li>Connected and supported Ethernet communication between the PC, UR5 robot controller, and Cognex vision system for system setup and data transfer.</li>
+<li>Programmed the Cognex camera to spot multiple screw holes in a single snapshot and send all their exact locations to the robot at once.</li>
 
 <li>Used URScript socket functions to establish communication, receive vision data, and convert X/Y coordinates into robot positions for accurate tool movement.</li>
 
@@ -121,12 +121,14 @@
 
 <li>Troubleshot TCP/socket communication, camera detection, calibration, robot positioning, and robot fault issues during system operation.</li>
 
-<li>Developed and tested basic Ladder Logic programs using LogixPro for PLC-based industrial automation scenarios.</li>
+<li>Tested both 3D cameras (Intel RealSense) and 2D industrial cameras (Cognex), choosing Cognex because it was faster, easier to set up, and much more reliable under factory lights.</li>
 
-<li>Conducted time studies and applied Kaizen and Lean Manufacturing principles to improve workstation efficiency and assembly-line throughput.</li>
+<li>Conducted time studies and applied Lean Manufacturing principles to improve workstation efficiency and assembly-line throughput.</li>
 
 <li>Supported installation, testing, operator training, and workstation improvements, including 3D-printed fixtures and robotic support structures.</li>
 
+<li> Adjusted factory lighting to stop shiny metal parts from blinding the camera, and moved the robot arm out of the way before each photo so it never blocked the view.</li>
+                
 <li>Prepared QMS documentation and project reports to document automation system activities and results.</li>
             </ul>
         </div>
@@ -148,19 +150,23 @@
 
         <ul class="list-disc list-inside space-y-2">
             <li>
-                Trained Cognex cameras to detect multiple LED screw-hole positions and extract coordinate data.
+                Used the robot and camera to take over three repetitive, time-consuming jobs: attaching end caps to brackets, driving screws into the driver box, and fastening bracket supports.
             </li>
             <li>
-                Implemented vision logic using EasyBuilder View and Spreadsheet View in Insight Explorer.
+                Allowed workers to place parts naturally on the table in the Field of View of Camera without needing expensive metal jigs, since the camera found the exact hole locations every time.
             </li>
             <li>
-                Transmitted coordinate data to the UR-5 using Serial Native Robot, TCP/IP, and Ethernet/IP.
+                Designed a two-station setup where a factory worker assembled half the light at Station 1 while the robot automatically drove screws on the next light at Station 2.
             </li>
             <li>
-                Implemented URScript and socket programming in UR Polyscope for dynamic robot motion control.
+                Conducted before-and-after time studies showing total assembly time dropped from 6 minutes 24 seconds down to nearly 5 minutes 7 seconds
             </li>
             <li>
-                Achieved a 1-minute reduction per product, significantly improving production efficiency.
+                Removed human hand fatigue during repetitive screw driving, ensuring every screw was driven straight and tight with fewer mistakes.
+            </li>
+            <li>
+                Wrote clear, step-by-step startup instructions and trained operators on how to run the workstation safely, cutting down follow-up support calls.
+
             </li>
 
             <!-- Project Media Gallery -->
@@ -179,6 +185,17 @@
             </video>
             <p class="text-gray-400 text-sm mt-2 text-center">
                 Screw detection using Cognex vision system
+            </p>
+        </div>
+
+         <!-- Video 2: Screw Detection -->
+        <div class="bg-gray-800 p-4 rounded-lg shadow-md">
+            <video controls class="w-full rounded-lg">
+                <source src="assets/projects/ScrewVideo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p class="text-gray-400 text-sm mt-2 text-center">
+                Screw Fitting after the Screw detection
             </p>
         </div>
 
